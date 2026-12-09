@@ -3,9 +3,10 @@
 
 - dead feed, or feed unreachable for --persist-months months in a row (blocked,
   empty or unreadable for the checker): look for a replacement on the same website (feed autodiscovery
-  links of the site pages, then common feed paths). A candidate is accepted
-  only if it is a valid RSS/Atom feed that published within --max-age-days
-  and is not already in the watchlist. The feed URL is updated in place.
+  links of the site pages that load without an HTTP error, then common feed
+  paths). A candidate is accepted only if it is a valid RSS/Atom feed with
+  items, that published within --max-age-days, is not an error page rendered
+  as a feed and is not already in the watchlist. The feed URL is updated in place.
 - abandoned feed (nothing published for more than 24 months): removed.
 
 The watchlist file is edited in place (one outline per line, so the diff stays
@@ -31,12 +32,15 @@ from urllib.parse import urljoin, urlsplit
 from xml.sax.saxutils import quoteattr
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from check_feeds import EXCEPTIONS, PROTOCOLS, SOURCE, UA, fetch, load_exceptions  # noqa: E402
+from check_feeds import EXCEPTIONS, META, PROTOCOLS, SOURCE, UA, download, load_exceptions, local, parse_feed  # noqa: E402
 
 FEED_TYPES = ("application/rss+xml", "application/atom+xml", "application/feed+json", "application/rdf+xml")
 COMMON_PATHS = ["feed/", "feed", "rss/", "rss", "rss.xml", "feed.xml", "atom.xml", "index.xml",
                 "feeds/posts/default", "blog/feed/", "blog/rss.xml", "news/feed/"]
 MAX_CANDIDATES = 25
+# channel titles of HTTP error pages that some sites also render as a feed
+ERROR_TITLE = re.compile(r"(?i)^\W*(?:[45]\d\d\b.*\b(?:error|not found|bad request|forbidden|denied)\b"
+                         r"|[45]\d\d\W*$|(?:error|(?:page )?not found|bad request|forbidden|access denied)\W*$)")
 
 
 class LinkParser(HTMLParser):
@@ -59,10 +63,13 @@ def norm(url):
 
 
 def fetch_page(url, timeout):
-    """Return (curl exit code, HTML of the page)."""
+    """Return (curl exit code, HTTP status code, HTML of the page)."""
     p = subprocess.run(["curl", "-sS", "-g", "-L", "--compressed", "--http1.1", "--max-time", str(timeout),
-                        "--max-filesize", "20000000", *PROTOCOLS, "-A", UA, url], capture_output=True)
-    return p.returncode, p.stdout.decode("utf-8", "replace")
+                        "--max-filesize", "20000000", *PROTOCOLS, "-A", UA,
+                        "-w", META.decode() + "%{http_code}", url], capture_output=True)
+    body, _, status = p.stdout.rpartition(META)
+    status = status.decode(errors="replace").strip()
+    return p.returncode, int(status) if status.isdigit() else 0, body.decode("utf-8", "replace")
 
 
 UNREACHABLE = {6, 7, 28}  # curl: DNS failure, connection refused, timeout
@@ -81,10 +88,12 @@ def candidates(feed, timeout):
 
     found = []
     for page in dict.fromkeys(p for p in pages if p):
-        code, html = fetch_page(page, timeout)
+        code, status, html = fetch_page(page, timeout)
         if page == root and code in UNREACHABLE:
             found = []  # the website itself is down: no point guessing paths on it
             break
+        if code or status >= 400:
+            continue  # error pages often advertise a feed of the error page itself
         parser = LinkParser()
         try:
             parser.feed(html)
@@ -108,15 +117,54 @@ def candidates(feed, timeout):
     return out[:MAX_CANDIDATES]
 
 
+def channel_title(body):
+    """Title of the feed itself (not of an item), or ""."""
+    body = body.lstrip(b"\xef\xbb\xbf \t\r\n")
+    try:
+        root = ET.fromstring(body)
+    except ET.ParseError:
+        return ""
+    channels = [root] + [e for e in root if local(e.tag) == "channel"]
+    for node in channels:
+        for child in node:
+            if local(child.tag) == "title":
+                return "".join(child.itertext()).strip()
+    return ""
+
+
+def check_candidate(url, timeout):
+    """Fetch a candidate feed: the check_feeds.fetch result plus the feed title."""
+    res, body = download(url, timeout)
+    if "status" in res:
+        return res
+    res.pop("_code", None)
+    try:
+        latest, count = parse_feed(body)
+    except Exception as e:
+        res["status"], res["error"] = "dead", f"invalid feed: {e}"[:160]
+        return res
+    res.update(status="ok", items=count, latest=latest.isoformat() if latest else None,
+               feed_title=channel_title(body))
+    return res
+
+
+def acceptable(res, max_age, now=None):
+    """Whether a checked candidate is a real, active feed."""
+    if res["status"] != "ok" or not res.get("items") or not res.get("latest"):
+        return False  # no items: the date can only come from the channel, not from posts
+    if ERROR_TITLE.search(res.get("feed_title") or ""):
+        return False
+    now = now or datetime.now(timezone.utc)
+    return now - datetime.fromisoformat(res["latest"]) <= timedelta(days=max_age)
+
+
 def find_replacement(feed, known, max_age, timeout):
     """First valid, active candidate in order of likelihood (checked in parallel)."""
     urls = [u for u in candidates(feed, timeout) if norm(u) not in known]
     with ThreadPoolExecutor(8) as ex:
-        checked = list(ex.map(lambda u: fetch(u, timeout), urls))
+        checked = list(ex.map(lambda u: check_candidate(u, timeout), urls))
     for url, res in zip(urls, checked):
-        if res["status"] != "ok" or not res.get("latest"):
-            continue
-        if datetime.now(timezone.utc) - datetime.fromisoformat(res["latest"]) > timedelta(days=max_age):
+        if not acceptable(res, max_age):
             continue
         final = res.get("final_url") or url
         if norm(final) in known:
@@ -220,7 +268,7 @@ def main():
     drop_exceptions(EXCEPTIONS, removals | set(replacements))
     Path(args.pr_body).write_text("\n".join([
         "Automatic fixes proposed by the monthly feed health check.", "",
-        "Dead or persistently unreachable feeds get a replacement found on the same website (valid RSS/Atom, published within "
+        "Dead or persistently unreachable feeds get a replacement found on the same website (valid RSS/Atom with items, published within "
         f"the last {args.max_age_days} days, not already listed); abandoned feeds are removed.", "",
         *body, "",
         "Check the replacements before merging: the new feed should be the same source. "
