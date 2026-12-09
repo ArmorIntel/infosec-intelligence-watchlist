@@ -12,7 +12,6 @@
         <outline text="Binary Ninja" title="Binary Ninja" type="rss" xmlUrl="https://binary.ninja/feed.xml" htmlUrl="https://binary.ninja/" />
         <outline text="capa" title="capa" type="rss" xmlUrl="https://github.com/mandiant/capa/commits/master.atom" htmlUrl="https://github.com/mandiant/capa/commits/master" />
         <outline text="capa-rules" title="capa-rules" type="rss" xmlUrl="https://github.com/mandiant/capa-rules/commits/master.atom" htmlUrl="https://github.com/mandiant/capa-rules/commits/master" />
-        <outline text="contagio" title="contagio" type="rss" xmlUrl="https://contagiodump.blogspot.com/feeds/posts/default?alt=rss" htmlUrl="https://contagiodump.blogspot.com/" />
         <outline text="Darknet - Hacking Tools" title="Darknet - Hacking Tools" type="rss" xmlUrl="https://www.darknet.org.uk/category/hacking-tools/feed/" htmlUrl="https://www.darknet.org.uk/" />
         <outline text="Exploit-DB" title="Exploit-DB" type="rss" xmlUrl="https://www.exploit-db.com/rss.xml" htmlUrl="https://www.exploit-db.com" />
         <outline text="r/OSINT" title="r/OSINT" type="rss" xmlUrl="https://www.reddit.com/r/OSINT/.rss" htmlUrl="https://www.reddit.com/r/OSINT/" />
