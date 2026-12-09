@@ -56,7 +56,6 @@
         <outline text="PortSwigger Blog" title="PortSwigger Blog" type="rss" xmlUrl="https://portswigger.net/blog/rss" htmlUrl="https://blog.portswigger.net/" />
         <outline text="PortSwigger Research" title="PortSwigger Research" type="rss" xmlUrl="https://portswigger.net/research/rss" htmlUrl="https://portswigger.net/research" />
         <outline text="Project Zero" title="Project Zero" type="rss" xmlUrl="https://projectzero.google/feed.xml" htmlUrl="https://googleprojectzero.blogspot.com/" />
-        <outline text="r/ReverseEngineering" title="r/ReverseEngineering" type="rss" xmlUrl="https://www.reddit.com/r/ReverseEngineering/.rss" htmlUrl="https://www.reddit.com/r/ReverseEngineering/" />
         <outline text="reverse.put.as" title="reverse.put.as" type="rss" xmlUrl="https://reverse.put.as/index.xml" htmlUrl="https://reverse.put.as/" />
         <outline text="Rhino Security Labs" title="Rhino Security Labs" type="rss" xmlUrl="https://rhinosecuritylabs.com/feed/" htmlUrl="https://rhinosecuritylabs.com" />
         <outline text="Securelist (Kaspersky)" title="Securelist (Kaspersky)" type="rss" xmlUrl="https://securelist.com/feed/" htmlUrl="https://securelist.com/" />
@@ -101,11 +100,11 @@
         <outline text="Microsoft Security Update Guide (MSRC)" title="Microsoft Security Update Guide (MSRC)" type="rss" xmlUrl="https://api.msrc.microsoft.com/update-guide/rss" htmlUrl="https://msrc.microsoft.com/update-guide" />
         <outline text="Netskope Blog" title="Netskope Blog" type="rss" xmlUrl="https://www.netskope.com/feed" htmlUrl="https://www.netskope.com/blog" />
         <outline text="Qualys Blog" title="Qualys Blog" type="rss" xmlUrl="https://blog.qualys.com/feed" htmlUrl="https://blog.qualys.com/" />
-        <outline text="Rapid7 - Detection &amp; Response" title="Rapid7 - Detection &amp; Response" type="rss" xmlUrl="https://www.rapid7.com/blog/tag/detection-and-response/rss/" htmlUrl="https://blog.rapid7.com/" />
+        <outline text="Rapid7 Blog" title="Rapid7 Blog" type="rss" xmlUrl="https://www.rapid7.com/rss.xml" htmlUrl="https://www.rapid7.com/blog/" />
         <outline text="Red Canary" title="Red Canary" type="rss" xmlUrl="https://redcanary.com/feed/" htmlUrl="https://redcanary.com/blog/" />
         <outline text="SentinelOne Blog" title="SentinelOne Blog" type="rss" xmlUrl="https://www.sentinelone.com/blog/feed/" htmlUrl="https://www.sentinelone.com/blog/" />
         <outline text="SOCRadar" title="SOCRadar" type="rss" xmlUrl="https://socradar.io/feed/" htmlUrl="https://socradar.io/" />
-        <outline text="Sophos News" title="Sophos News" type="rss" xmlUrl="https://news.sophos.com/feed/" htmlUrl="https://nakedsecurity.sophos.com/" />
+        <outline text="Sophos Blog" title="Sophos Blog" type="rss" xmlUrl="https://www.sophos.com/en-us/blog/feed" htmlUrl="https://www.sophos.com/en-us/blog" />
         <outline text="Symantec Enterprise Blogs" title="Symantec Enterprise Blogs" type="rss" xmlUrl="https://sed-cms.broadcom.com/rss/v1/blogs/rss.xml" htmlUrl="https://symantec-blogs.broadcom.com/blogs/" />
         <outline text="Tenable - Resources" title="Tenable - Resources" type="rss" xmlUrl="https://www.xorlab.com/en/blog/rss.xml" htmlUrl="https://www.xorlab.com/en/blog" />
         <outline text="Tenable Blog" title="Tenable Blog" type="rss" xmlUrl="https://feeds.feedburner.com/tenable/qaXL" htmlUrl="https://www.tenable.com/podcast" />
@@ -124,7 +123,6 @@
         <outline text="CERT.LV" title="CERT.LV" type="rss" xmlUrl="https://cert.lv/en/feed/rss/all" htmlUrl="https://cert.lv/" />
         <outline text="CISA - All Advisories" title="CISA - All Advisories" type="rss" xmlUrl="https://www.cisa.gov/cybersecurity-advisories/all.xml" htmlUrl="https://us-cert.cisa.gov/" />
         <outline text="Cybermalveillance.gouv.fr" title="Cybermalveillance.gouv.fr" type="rss" xmlUrl="https://www.cybermalveillance.gouv.fr/feed/atom-flux-actualites" htmlUrl="https://www.cybermalveillance.gouv.fr/" />
-        <outline text="EG-CERT" title="EG-CERT" type="rss" xmlUrl="https://www.egcert.eg/feed/" htmlUrl="https://www.egcert.eg/" />
         <outline text="Europol - Newsroom" title="Europol - Newsroom" type="rss" xmlUrl="https://www.europol.europa.eu/cms/api/rss/news" htmlUrl="https://www.europol.europa.eu" />
         <outline text="FIRST - News" title="FIRST - News" type="rss" xmlUrl="https://first.org/newsroom/news/rss.xml" htmlUrl="https://www.first.org/newsroom/news/" />
         <outline text="HKCERT" title="HKCERT" type="rss" xmlUrl="https://www.hkcert.org/getrss/security-bulletin" htmlUrl="https://www.hkcert.org/getrss/security-bulletin" />
