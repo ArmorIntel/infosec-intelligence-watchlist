@@ -566,10 +566,6 @@
       "en": "MIT News stories on computer science and AI, mostly CSAIL research. Institutional news from a university lab, covering new systems and results.",
       "fr": "Actualités du MIT sur l'informatique et l'IA, surtout les recherches du CSAIL. Communication institutionnelle d'un laboratoire universitaire : nouveaux systèmes et résultats."
     },
-    "https://news.sophos.com/feed/": {
-      "en": "Sophos News: the vendor's hub for threat research, incident response reports and security news, including Sophos X-Ops work. Good for ransomware and endpoint threat analysis.",
-      "fr": "Sophos News : le site de l'éditeur pour la recherche sur les menaces, les rapports de réponse à incident et l'actualité, dont les travaux de Sophos X-Ops. Utile sur ransomwares et endpoints."
-    },
     "https://news.ycombinator.com/rss": {
       "en": "Hacker News front page: community-voted links on programming, startups, security and tech, with active discussion threads. Good for spotting what engineers are reading.",
       "fr": "Page d'accueil de Hacker News : liens votés par la communauté sur la programmation, les startups, la sécurité et la tech, avec des fils de discussion actifs. Pour voir ce que lisent les ingénieurs."
@@ -898,10 +894,6 @@
       "en": "Deeplinks, the Electronic Frontier Foundation's blog on digital rights, privacy, surveillance and tech law. Advocacy-oriented, with legal and technical analysis.",
       "fr": "Deeplinks, le blog de l'Electronic Frontier Foundation sur les droits numériques, la vie privée, la surveillance et le droit. Engagé, avec des analyses juridiques et techniques."
     },
-    "https://www.egcert.eg/feed/": {
-      "en": "Feed of Egypt's national CERT (EG-CERT): announcements and security advisories from the organization.",
-      "fr": "Flux d'EG-CERT, le CERT national égyptien : annonces et avis de sécurité de l'organisation."
-    },
     "https://www.elastic.co/security-labs/rss/feed.xml": {
       "en": "Elastic's security research team: malware and intrusion analysis, detection engineering and threat hunting, often with detection rules.",
       "fr": "Équipe de recherche sécurité d'Elastic : analyse de malwares et d'intrusions, ingénierie de détection et threat hunting, souvent avec des règles de détection."
@@ -1094,9 +1086,9 @@
       "en": "Ransomware.live's feed of victims newly posted on ransomware gang leak sites. Automated, and based on claims by the criminals themselves.",
       "fr": "Le flux de Ransomware.live des victimes nouvellement publiées sur les sites de fuite des groupes de ransomware. Automatisé, fondé sur les revendications des criminels."
     },
-    "https://www.rapid7.com/blog/tag/detection-and-response/rss/": {
-      "en": "Rapid7's blog filtered to detection and response: SOC practice, detection engineering and incident insights. Vendor content, useful for blue-team methods.",
-      "fr": "Le blog de Rapid7 filtré sur la détection et réponse : pratique SOC, ingénierie de détection et retours d'incidents. Contenu éditeur, utile pour les méthodes blue team."
+    "https://www.rapid7.com/rss.xml": {
+      "en": "Rapid7's blog: threat research, vulnerability analysis, detection and response practice and incident insights. Vendor content, useful for blue-team methods.",
+      "fr": "Le blog de Rapid7 : recherche sur les menaces, analyses de vulnérabilités, pratique de la détection et réponse et retours d'incidents. Contenu éditeur, utile pour les méthodes blue team."
     },
     "https://www.reddit.com/r/CryptoCurrencies/.rss": {
       "en": "r/CryptoCurrencies, a large Reddit community discussing crypto projects, news and markets. Opinionated and speculative; treat as sentiment, not verified reporting.",
@@ -1113,10 +1105,6 @@
     "https://www.reddit.com/r/OSINT/.rss": {
       "en": "Reddit community on open-source intelligence: techniques, tools, investigations and questions. Good for learning OSINT methods and discovering tools.",
       "fr": "Communauté Reddit sur le renseignement d'origine sources ouvertes : techniques, outils, enquêtes et questions. Utile pour apprendre l'OSINT et découvrir des outils."
-    },
-    "https://www.reddit.com/r/ReverseEngineering/.rss": {
-      "en": "Reddit community sharing reverse engineering tools, techniques, write-ups and papers.",
-      "fr": "Communauté Reddit qui partage outils, techniques, analyses et articles de rétro-ingénierie."
     },
     "https://www.reddit.com/r/TOR/.rss": {
       "en": "r/TOR, a Reddit community about the Tor network and Tor Browser. User questions, troubleshooting and news; quality varies, as with any forum.",
@@ -1193,6 +1181,10 @@
     "https://www.sentinelone.com/labs/feed/": {
       "en": "SentinelOne's research team: malware, APT and cybercrime analyses with indicators, plus conference talks from LABScon.",
       "fr": "Équipe de recherche de SentinelOne : analyses de malwares, APT et cybercriminalité avec indicateurs, et présentations de la conférence LABScon."
+    },
+    "https://www.sophos.com/en-us/blog/feed": {
+      "en": "Sophos Blog: the vendor's hub for threat research, incident response reports and security news, including Sophos X-Ops work. Good for ransomware and endpoint threat analysis.",
+      "fr": "Sophos Blog : le site de l'éditeur pour la recherche sur les menaces, les rapports de réponse à incident et l'actualité, dont les travaux de Sophos X-Ops. Utile sur ransomwares et endpoints."
     },
     "https://www.techmeme.com/feed.xml": {
       "en": "Techmeme, an aggregator that groups the day's top tech stories from many outlets with commentary links. Shows what the tech press is covering.",

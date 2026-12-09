@@ -12,6 +12,7 @@ https://community.arm.com/arm-research/rss # Research lab, low frequency
 https://security.googleblog.com/feeds/posts/default # Google security research, low frequency
 https://hshrzd.wordpress.com/feed/ # Recognised malware researcher (hasherezade)
 https://44con.com/feed/ # Conference, publishes around events
+https://www.cert.si/en/category/news/feed/ # Government CERT, English news published less often than Slovenian
 
 # Valid feeds without item dates
 https://www.europol.europa.eu/cms/api/rss/news # Items carry no date
@@ -20,3 +21,31 @@ https://csdl-api.computer.org/api/rss/periodicals/trans/tq/rss.xml # Items carry
 
 # Works in RSS readers despite a server quirk
 https://www.lightbluetouchpaper.org/feed/ # Expired certificate but still active (Cambridge security group)
+https://shostack.org/feed.xml # Malformed XML that readers tolerate
+https://www.sophos.com/en-us/blog/feed # Stalls for the checker's user agent, answers other clients
+
+# Blocked for GitHub runners only, answers from other networks
+https://gizmodo.com/feed # HTTP 403 on GitHub runners
+https://importai.substack.com/feed # HTTP 403 on GitHub runners
+https://news.ycombinator.com/rss # HTTP 419 on GitHub runners
+https://www.homelandsecuritynewswire.com/rss.xml # Incomplete TLS chain on GitHub runners
+https://www.secjuice.com/rss/ # HTTP 403 on GitHub runners
+https://zetter.substack.com/feed # HTTP 403 on GitHub runners
+
+# Reddit rate-limits scripts (HTTP 429); RSS readers fetch these feeds
+https://www.reddit.com/r/CryptoCurrencies/.rss
+https://www.reddit.com/r/Information_Security/.rss
+https://www.reddit.com/r/Malware/.rss
+https://www.reddit.com/r/OSINT/.rss
+https://www.reddit.com/r/TOR/.rss
+https://www.reddit.com/r/apple/.rss
+https://www.reddit.com/r/blueteamsec/.rss
+https://www.reddit.com/r/fulldisclosure/.rss
+https://www.reddit.com/r/netsec/.rss
+https://www.reddit.com/r/opensource/.rss
+https://www.reddit.com/r/pwned/.rss
+https://www.reddit.com/r/redteamsec/.rss
+https://www.reddit.com/r/selfhosted/.rss
+https://www.reddit.com/r/thehatedone/.rss
+https://www.reddit.com/r/websec/.rss
+https://www.reddit.com/r/zeroday/.rss
