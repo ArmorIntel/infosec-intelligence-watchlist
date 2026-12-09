@@ -266,10 +266,6 @@
       "en": "Arm Research blog posts on processor architecture, security and emerging hardware research. Vendor research content, useful for low-level and embedded topics.",
       "fr": "Articles du blog Arm Research sur l'architecture des processeurs, la sécurité et la recherche matérielle. Contenu de recherche d'un éditeur, utile pour l'embarqué et le bas niveau."
     },
-    "https://contagiodump.blogspot.com/feeds/posts/default?alt=rss": {
-      "en": "Contagio, a long-running blog sharing malware samples and threat analyses. Best used as an archive of past samples and reports.",
-      "fr": "Contagio, blog historique qui partage des échantillons de malwares et des analyses de menaces. À consulter surtout comme archive d'échantillons et de rapports."
-    },
     "https://cryptoactu.com/feed.xml": {
       "en": "CryptoActu, a French-language crypto news site covering markets, regulation and security incidents. Handy for francophone readers following the sector.",
       "fr": "CryptoActu, site d'actualité crypto en français : marchés, régulation et incidents de sécurité. Pratique pour suivre le secteur en francophonie."
@@ -730,7 +726,7 @@
       "en": "Security stories from Tech Xplore, mixing academic research and tech news on cybersecurity and privacy.",
       "fr": "Articles sécurité de Tech Xplore, mêlant recherche universitaire et actualité tech sur la cybersécurité et la vie privée."
     },
-    "https://thecyberwire.com/feeds/rss.xml": {
+    "https://thecyberwire.com/index.rss": {
       "en": "News and briefings from CyberWire, summarizing security stories across threats, policy and industry.",
       "fr": "Actualités et briefings de CyberWire, qui résument les sujets de sécurité : menaces, politique et industrie."
     },
