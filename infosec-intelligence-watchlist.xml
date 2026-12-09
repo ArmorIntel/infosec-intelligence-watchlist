@@ -23,7 +23,7 @@
         <outline text="SecurityWeek" title="SecurityWeek" type="rss" xmlUrl="https://www.securityweek.com/feed/" htmlUrl="https://www.securityweek.com/" />
         <outline text="Tech Xplore - Security" title="Tech Xplore - Security" type="rss" xmlUrl="https://techxplore.com/rss-feed/security-news/" htmlUrl="https://techxplore.com/security-news/" />
         <outline text="TechRepublic - Security" title="TechRepublic - Security" type="rss" xmlUrl="https://www.techrepublic.com/rssfeeds/topic/security/" htmlUrl="https://www.techrepublic.com/rssfeeds/topic/security/" />
-        <outline text="The CyberWire" title="The CyberWire" type="rss" xmlUrl="https://thecyberwire.com/feeds/rss.xml" htmlUrl="https://thecyberwire.com/index.html" />
+        <outline text="The CyberWire" title="The CyberWire" type="rss" xmlUrl="https://thecyberwire.com/index.rss" htmlUrl="https://thecyberwire.com/index.html" />
         <outline text="The Hacker News" title="The Hacker News" type="rss" xmlUrl="https://feeds.feedburner.com/TheHackersNews" htmlUrl="https://thehackernews.com/" />
         <outline text="The Record" title="The Record" type="rss" xmlUrl="https://therecord.media/feed/" htmlUrl="https://therecord.media/" />
         <outline text="The Register - Security" title="The Register - Security" type="rss" xmlUrl="https://www.theregister.com/security/headlines.atom" htmlUrl="https://www.theregister.co.uk/security/" />
@@ -211,7 +211,6 @@
         <outline text="Binary Ninja" title="Binary Ninja" type="rss" xmlUrl="https://binary.ninja/feed.xml" htmlUrl="https://binary.ninja/" />
         <outline text="capa" title="capa" type="rss" xmlUrl="https://github.com/mandiant/capa/commits/master.atom" htmlUrl="https://github.com/mandiant/capa/commits/master" />
         <outline text="capa-rules" title="capa-rules" type="rss" xmlUrl="https://github.com/mandiant/capa-rules/commits/master.atom" htmlUrl="https://github.com/mandiant/capa-rules/commits/master" />
-        <outline text="contagio" title="contagio" type="rss" xmlUrl="https://contagiodump.blogspot.com/feeds/posts/default?alt=rss" htmlUrl="https://contagiodump.blogspot.com/" />
         <outline text="Darknet - Hacking Tools" title="Darknet - Hacking Tools" type="rss" xmlUrl="https://www.darknet.org.uk/category/hacking-tools/feed/" htmlUrl="https://www.darknet.org.uk/" />
         <outline text="Exploit-DB" title="Exploit-DB" type="rss" xmlUrl="https://www.exploit-db.com/rss.xml" htmlUrl="https://www.exploit-db.com" />
         <outline text="r/OSINT" title="r/OSINT" type="rss" xmlUrl="https://www.reddit.com/r/OSINT/.rss" htmlUrl="https://www.reddit.com/r/OSINT/" />

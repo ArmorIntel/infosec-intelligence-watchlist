@@ -23,7 +23,7 @@
         <outline text="SecurityWeek" title="SecurityWeek" type="rss" xmlUrl="https://www.securityweek.com/feed/" htmlUrl="https://www.securityweek.com/" />
         <outline text="Tech Xplore - Security" title="Tech Xplore - Security" type="rss" xmlUrl="https://techxplore.com/rss-feed/security-news/" htmlUrl="https://techxplore.com/security-news/" />
         <outline text="TechRepublic - Security" title="TechRepublic - Security" type="rss" xmlUrl="https://www.techrepublic.com/rssfeeds/topic/security/" htmlUrl="https://www.techrepublic.com/rssfeeds/topic/security/" />
-        <outline text="The CyberWire" title="The CyberWire" type="rss" xmlUrl="https://thecyberwire.com/feeds/rss.xml" htmlUrl="https://thecyberwire.com/index.html" />
+        <outline text="The CyberWire" title="The CyberWire" type="rss" xmlUrl="https://thecyberwire.com/index.rss" htmlUrl="https://thecyberwire.com/index.html" />
         <outline text="The Hacker News" title="The Hacker News" type="rss" xmlUrl="https://feeds.feedburner.com/TheHackersNews" htmlUrl="https://thehackernews.com/" />
         <outline text="The Record" title="The Record" type="rss" xmlUrl="https://therecord.media/feed/" htmlUrl="https://therecord.media/" />
         <outline text="The Register - Security" title="The Register - Security" type="rss" xmlUrl="https://www.theregister.com/security/headlines.atom" htmlUrl="https://www.theregister.co.uk/security/" />
